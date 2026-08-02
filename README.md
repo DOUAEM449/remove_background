@@ -27,7 +27,7 @@ pip install rembg pillow
 ## ▶️ How to run
 
 1. Place your image file in the project folder.
-2. Rename it to `douaa.png` (or update the filename in `main.py`).
+2. Make sure the filename in `main.py` matches your image file (for example, `douaa.png` in this sample project).
 3. Run:
 
 ```bash
@@ -38,6 +38,6 @@ The output image will be saved as `output2.png`.
 
 ## 💡 Notes
 
-- The project currently expects an input file named `douaa.png`.
+- The sample project currently uses `douaa.png` as the input image.
 - If you want to use a different image, update the filename in `main.py`.
 - On some systems, you may need to install additional build tools if `rembg` fails to install.
